@@ -1,42 +1,28 @@
-.nfs*
+# IDE settings
+.vscode/
+.DS_Store
 
-# compilation and distribution
-__pycache__
-_ext
-*.pyc
-*.pyd
-*.so
-*.dll
-*.egg-info/
+# Python
+__pycache__/
+*.egg*
 build/
-dist/
-wheels/
 
-# pytorch/python/numpy formats
-*.pth
-*.pkl
-*.npy
-*.ts
-model_ts*.txt
+# Jupyter
+*-checkpoint.ipynb
 
-# onnx models
-*.onnx
+# Compiled or Cython
+_C.*
 
-# ipython/jupyter notebooks
-**/.ipynb_checkpoints/
+# Outputs and model files
+outputs/
+checkpoints/
+demo/backend/checkpoints/*.pt
 
-# Editor temporaries
-*.swn
-*.swo
-*.swp
-*~
+# Virtual environments
+**env**/
 
-# editor settings
-.idea
-.vscode
-_darcs
+# SLURM output logs
+slurm*.out
 
-# demo 
-**/node_modules
-yarn.lock
-package-lock.json
+# Excess files I dont't want to track
+Excess_files/
